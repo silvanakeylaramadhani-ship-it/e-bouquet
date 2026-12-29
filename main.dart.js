@@ -42273,7 +42273,7 @@ A.aml.prototype={
 $1(a){return!1},
 $S:324}
 A.amn.prototype={
-$2(a,b){var s,r,q,p,o,n,m,l,k,j=null,i=b.b,h=i<600,g=h?16:56,f=h?24:72,e=h?28:44,d=h?315:410,c=h?i*1.08:635
+$2(a,b){var s,r,q,p,o,n,m,l,k,j=null,i=b.b,h=i<600,g=h?16:56,f=h?24:72,e=h?28:44,d=h?315:410,c=h?i*1.24:635
 i=h?-68:-185
 i=A.m7(j,A.hj(new A.Mk(new A.amm(),B.zQ,A.a2y("assets/images/glow_circle.png",j,B.f5,c,c),j),!0,j),j,j,j,j,i,j)
 s=h?1.05:1.16
