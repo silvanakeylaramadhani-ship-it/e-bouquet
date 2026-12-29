@@ -42265,7 +42265,7 @@ r.toString
 s=A.yC(new A.amk(this),null,t.z)
 A.lZ(r).ad8(A.arT(s,B.lj,!1,null),new A.aml())},
 O(a){var s=this,r=null,q=t.E
-return new A.j3("",A.aqL(new A.amn(s,s.a.c)),A.c([A.LK(A.c([A.lA(new A.hq("SHARE AS LINK",s.ga4w(),!0,r),1),B.kM,A.lA(new A.hq("SHARE AS PNG",s.gaeD(),!0,r),1)],q),B.bP),B.eN,new A.hq("MAKE ANOTHER BOUQUET",s.gadJ(),!1,r),B.yr,B.a5D],q),r)}}
+return new A.j3("",A.aqL(new A.amn(s,s.a.c)),A.c([A.LK(A.c([A.lA(new A.hq("COPY LINK",s.ga4w(),!0,r),1),B.kM,A.lA(new A.hq("SHARE",s.gaeD(),!0,r),1)],q),B.bP),B.eN,new A.hq("MAKE ANOTHER BOUQUET",s.gadJ(),!1,r),B.yr,B.a5D],q),r)}}
 A.amk.prototype={
 $1(a){return new A.oe(this.a.a.c,null)},
 $S:322}
@@ -42274,7 +42274,7 @@ $1(a){return!1},
 $S:324}
 A.amn.prototype={
 $2(a,b){var s,r,q,p,o,n,m,l,k,j=null,i=b.b,h=i<600,g=h?16:56,f=h?24:72,e=h?28:44,d=h?315:410,c=h?i*1.32:590
-i=h?-92:-170
+i=h?-100:-170
 i=A.m7(j,A.hj(new A.Mk(new A.amm(),B.zQ,A.a2y("assets/images/glow_circle.png",j,B.f5,c,c),j),!0,j),j,j,j,j,i,j)
 s=h?1.05:1.16
 r=this.b
